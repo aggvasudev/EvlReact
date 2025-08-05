@@ -1,0 +1,183 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@font-face {
+  font-family: 'Nastaliq';
+  src: url('./assets/Noto_Nastaliq_Urdu/NotoNastaliqUrdu-VariableFont_wght.ttf');
+}
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+@media print {
+  thead {
+     font-size: 10px !important; 
+ }
+ table{
+   font-size: 12px !important;
+ }
+ table th, table td{
+   padding-top: 0 !important;
+   padding-bottom: 0 !important;
+ }
+ .header_print{
+   margin: 5px 10px !important;
+ }
+ .btn_print{
+   display: none;
+ }
+ .fields_print1 p, .fields_print label, .fields_print span{
+   font-size: 12px !important;
+ }
+}
+
+/* .text_urdu{
+  font-family: 'Nastaliq';
+} */
+
+.reporttemplate_1951 td, .reporttemplate_1951 p, .reporttemplate_1951 label, .reporttemplate_1951 th, .reporttemplate_1951{
+  font-family: 'Nastaliq';
+}
+/* .card {
+  transition: transform 0.5s;
+}
+
+.card:hover {
+  transform: rotateY(180deg);
+}
+
+.card .back {
+  transform: rotateY(180deg);
+} */
+
+
+
+
+/* user manual css */
+/* .report_output {
+  position: relative;
+  height: 101vh;
+  background-image: url(./assets/logo.png);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: 500px;
+}
+.report_output::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(255, 255, 255, 0.9);
+}
+.report_output .report_output_inside {
+  position: relative;
+  z-index: 1;
+} */
+.user-manual {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.8);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  z-index: 1000;
+}
+
+.user-manual img {
+  max-width: 90%;
+  max-height: 80%;
+  margin-bottom: 20px;
+}
+
+.user-manual button {
+  margin: 10px;
+  padding: 10px 20px;
+  font-size: 16px;
+  background-color: #007bff;
+  border: none;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.user-manual button:hover {
+  background-color: #0056b3;
+}
+
+.user-manual button:focus {
+  outline: none;
+}
+
+.user-manual .buttons {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+}
+
+@media (max-width: 600px) {
+  .user-manual img {
+      max-width: 90%;
+      max-height: 50%;
+  }
+
+  .user-manual button {
+      font-size: 14px;
+      padding: 8px 16px;
+  }
+}
+
+
+
+/* PrintStyles.css */
+.print-container {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  font-family: Arial, sans-serif;
+}
+
+.watermark {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  opacity: 0.1;
+  pointer-events: none;
+  z-index: -1;
+}
+
+.watermark img {
+  width: 600px;
+  height: auto;
+}
+
+.content {
+  position: relative;
+  z-index: 1;
+  padding: 0px;
+}
+
+/* Print-specific styles */
+@media print {
+  .watermark {
+    display: block;
+  }
+}

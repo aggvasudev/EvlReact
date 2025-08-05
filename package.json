@@ -1,0 +1,64 @@
+{
+  "name": "election-commision",
+  "version": "0.1.0",
+  "private": true,
+  "homepage": "/evl",
+  "dependencies": {
+    "@emotion/styled": "^11.11.5",
+    "@material-tailwind/react": "^2.1.9",
+    "@mui/material": "^5.15.14",
+    "@testing-library/jest-dom": "^5.17.0",
+    "@testing-library/react": "^13.4.0",
+    "@testing-library/user-event": "^13.5.0",
+    "crypto-js": "^4.2.0",
+    "flowbite-react": "^0.7.2",
+    "gulp-header": "^2.0.9",
+    "jspdf": "^2.5.1",
+    "next": "^14.2.13",
+    "qrcode": "^1.5.3",
+    "qrcode.react": "^3.1.0",
+    "react": "^18.2.0",
+    "react-advanced-news-ticker": "^1.0.1",
+    "react-datepicker": "^6.6.0",
+    "react-dom": "^18.2.0",
+    "react-router-dom": "^6.23.1",
+    "react-scripts": "^5.0.1",
+    "react-select": "^5.8.0",
+    "react-select-search": "^4.1.7",
+    "react-slick": "^0.30.2",
+    "reactjs-flip-card": "^2.0.3",
+    "sass": "^1.72.0",
+    "scss": "^0.2.4",
+    "slick-carousel": "^1.8.1",
+    "web-vitals": "^2.1.4",
+    "webpack": "^5.95.0"
+  },
+  "scripts": {
+    "start": "react-scripts start",
+    "build": "react-scripts build",
+    "test": "react-scripts test",
+    "eject": "react-scripts eject"
+  },
+  "eslintConfig": {
+    "extends": [
+      "react-app",
+      "react-app/jest"
+    ]
+  },
+  "browserslist": {
+    "production": [
+      ">0.2%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
+  },
+  "devDependencies": {
+    "gh-pages": "^6.1.1",
+    "tailwindcss": "^3.3.6"
+  }
+}
