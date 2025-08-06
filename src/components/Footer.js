@@ -35,9 +35,9 @@ function Footer() {
   }, []);
 
   return (
-    <footer className="h-6 flex justify-evenly w-full bg-dark-blue blue sticky top-full">
+    <footer className="h-6 px-5 flex justify-between w-full bg-dark-blue blue sticky top-full">
       <p className="text-center h-full items-center justify-center text-white flex">Copyright 2024. All rights reserved.</p>
-      <h2 className="text-center h-full items-center justify-center text-white flex">Device ID: {deviceId}</h2>
+      {/* <h2 className="text-center h-full items-center justify-center text-white flex">Device ID: {deviceId}</h2> */}
       <div>
         <Link
           to="/Landingpageabout"

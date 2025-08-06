@@ -29,6 +29,12 @@ function Landingheader() {
                     </div>
                 </div>
 
+                <div className='text-white'>
+                    <p className='text-[#ff671f] uppercase font-bold'>
+                        Welcome to Project SAROVAR
+                    </p>
+                    <h4 className='text-black uppercase'>Self Attested Report of Ventage Electoral Roll</h4>
+                </div>
                 {/* right side navbar  */}
                 <div className='my-auto'>
                     {/* login signup button  */}

@@ -199,10 +199,10 @@ function Landingpage() {
                     0191-2477519 (JMU)
                   </span>
                 </div>
-                <p>For Support</p>
-                <Link to="/evl/FormValidationPage">
+                {/* <p>For Support</p> */}
+                {/* <Link to="/evl/FormValidationPage">
   <button>Raise Support Incident</button>
-</Link> 
+</Link>  */}
 
                 <div className="flex gap-2">
                   <svg

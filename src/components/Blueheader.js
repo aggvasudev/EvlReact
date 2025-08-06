@@ -10,13 +10,13 @@ function Blueheader() {
 
   return (
     <div className="bg-dark-blue flex py-1 justify-between px-6">
-      <div className="flex gap-4">
-        <p className='text-white'>
-        <span className='text-[#ff671f] font-medium'>     
-    Welcome to the Sarover.
-  </span>        </p>
-        
-      </div>
+<div className="flex gap-4">
+  <p className='text-white'>
+    <p className='text-[#ff671f] font-medium'>
+      Visitors: <span>12,847</span>
+    </p>        
+  </p>
+</div>
       <div>
         <a className='text-white hover:underline' href={samplePDF1} target="_blank"
           rel="noreferrer">
